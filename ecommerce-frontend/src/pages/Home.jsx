@@ -18,7 +18,7 @@ const handleLogout = () => {
 };
 
 useEffect(() => {
-  fetch("http://localhost:5000/api/analytics/recommendations")
+  fetch("https://ecommerce-backend-6m5s.onrender.com/api/analytics/recommendations")
     .then((res) => res.json())
     .then((data) => {
       setRecommendations(data.recommendations || []);

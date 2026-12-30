@@ -28,7 +28,7 @@ function Checkout() {
         shippingAddress: { address, city, phone },
       };
 
-      const response = await axios.post('http://localhost:5000/api/orders', orderData, config);
+      const response = await axios.post('https://ecommerce-backend-6m5s.onrender.com/api/orders', orderData, config);
 
       if (response.status === 201 || response.status === 200) {
         alert('Order placed successfully!');

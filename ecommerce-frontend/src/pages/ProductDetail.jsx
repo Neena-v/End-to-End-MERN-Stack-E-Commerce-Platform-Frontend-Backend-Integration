@@ -14,7 +14,7 @@ function ProductDetail() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    axios.get(`http://localhost:5000/api/products/${id}`)
+    axios.get(`https://ecommerce-backend-6m5s.onrender.com/api/products/${id}`)
       .then(response => {
         setProduct(response.data);
         setLoading(false);

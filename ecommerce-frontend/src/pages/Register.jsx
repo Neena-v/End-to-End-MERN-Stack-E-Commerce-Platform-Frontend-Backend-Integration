@@ -14,7 +14,7 @@ const Register = () => {
   const handleRegister = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:5000/api/auth/register', {
+      await axios.post('https://ecommerce-backend-6m5s.onrender.com/api/auth/register', {
         name,
         email,
         password,

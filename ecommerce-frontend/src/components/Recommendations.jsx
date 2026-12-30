@@ -6,7 +6,7 @@ export default function Recommendations({ productIds }) {
 
   useEffect(() => {
     if (!key) return;
-    fetch(`http://localhost:5000/api/analytics/recommendations?productIds=${key}`)
+    fetch(`https://ecommerce-backend-6m5s.onrender.com/api/analytics/recommendations?productIds=${key}`)
       .then(r => r.json())
       .then(d => setItems(d.recommendations || []))
       .catch(console.error);
